@@ -175,6 +175,13 @@ Worked example for a >3min upload: `student-loan-thumbnail-prompts.md`.
 
 ## Things that will waste your time if you don't know them
 
+- **To read an Instagram/TikTok reel, dispatch "TOOLS - Reel intake"** (`reel-intake.yml`) and
+  read `reels/<id>/` off the `reel-intake` branch. Don't try anything else first: the sandbox
+  can't reach instagram.com, Nexlev's reel watcher isn't on the free plan, and vidIQ had 0 credits
+  (2026-11-29). Two workflow bugs were fixed that day: an info.json/mp4 mix-up and PyAV breaking
+  faster-whisper. Open work: an Islamic procrastination reel series, paused mid-task. Resume from
+  [`instagram/procrastination-reels.md`](instagram/procrastination-reels.md).
+
 - **Nexlev is on the FREE plan.** Every `get_my_*` analytics tool (CTR, retention, traffic
   sources) returns `ACCESS DENIED`. `youtube_video_details` is capped at 10 calls/24h.
   Public channel/shorts/video listing tools work fine.
