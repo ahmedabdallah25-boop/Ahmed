@@ -64,7 +64,10 @@ jobs:
           from faster_whisper import WhisperModel
           out = f"reels/{os.environ['ID']}"
           m = WhisperModel("large-v3", device="cpu", compute_type="int8")
-          segs, info = m.transcribe(f"{out}/audio.wav", language=os.environ["LANG_CODE"] or None,
+          import wave, numpy as np
+          with wave.open(f"{out}/audio.wav") as w:  # bypass PyAV (API drift breaks decode_audio)
+              pcm = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
+          segs, info = m.transcribe(pcm, language=os.environ["LANG_CODE"] or None,
                                     beam_size=5, vad_filter=False)
           rows = [{"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip()} for s in segs]
           json.dump({"duration": info.duration, "language": info.language, "segments": rows},
