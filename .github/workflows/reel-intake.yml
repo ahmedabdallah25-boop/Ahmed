@@ -55,7 +55,7 @@ jobs:
           LANG_CODE: ${{ inputs.language }}
         run: |
           OUT="reels/$ID"
-          V=$(ls "$OUT"/video.* | head -1)
+          V=$(ls "$OUT"/video.* | grep -v "\.json$" | head -1)
           ffmpeg -loglevel error -i "$V" -ac 1 -ar 16000 "$OUT/audio.wav"
           mkdir -p "$OUT/frames"
           ffmpeg -loglevel error -i "$V" -vf "fps=1,scale=480:-2" "$OUT/frames/t%03d.jpg"
