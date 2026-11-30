@@ -1,64 +1,94 @@
-# Eid Al Etihad 55 reel, v2 (phone copy)
+# Eid Al Etihad 55 reel, v3 (phone copy) — in Somayeh Berenjian's format
 
-Style: talking to camera, fast cuts, funny observations first, one honest moment at the end.
-Every line is its own clip. Jump-cut between locations if you can (car, café, street, balcony).
-Runtime about 50 s. Fill in the [brackets] with your real numbers.
+Modelled on her reel DRr-Zsgkhvn (The Oasis, 54 s, 9.5K likes), pulled 2026-11-30 via
+"TOOLS - Reel intake". Her pattern: **doubt → proof → doubt → proof → "here's what most people
+miss" → number → "some will see it now, most too late."** Calm, certain, no jokes.
 
-## Script
+## How she films it (copy this)
 
-**HOOK (0–3 s)**
-55 years of the UAE… and I *still* can't explain this country to my family back home.
-*(exasperated, straight to lens)*
+- Seated at a table, **black background**, one soft key light from the side. Dark top.
+- **Two camera angles** and cut between them every line: side profile looking off-camera,
+  and a front three-quarter angle talking to an unseen interviewer, not the lens.
+- **Split screen:** her in the top half, a photo or clip of what she's naming in the bottom half.
+  It goes back to just her on the opinion lines.
+- **One short phrase on screen at a time**, big white serif with a shadow, mid-frame
+  ("some people laughed", "but they did", "Ð1600 to 1900").
+- Hands moving, a coffee cup on the table, small smile on the payoff lines. About 54 s.
 
-They ask, "Is it safe?"
-I left my phone on a café table for forty minutes.
-Came back. Still there. Someone had put a napkin on it… to *protect* it.
-*(deadpan, hold up the phone)*
+## Script (~55 s)
 
-One a.m., I honk outside the cafeteria.
-Karak comes to my car window. I don't have cash.
-"No problem, pay tomorrow."
-*(in the car, sipping, shrug at camera)*
+The UAE follows one simple pattern.
+Every time people doubt it… it becomes the thing the world copies.
+*(profile angle)*
 
-Summer is forty-eight degrees.
-So we don't walk. We go car… to mall… to car.
-That's my cardio.
-*(point left, point right, point left)*
+1971. The emirates decide to become one country.
+Plenty of people said it wouldn't last.
+*(B-roll: 1971 union photo)*
+It's lasted fifty-five years.
+*(front angle, small smile)*
 
-My neighbour's from Kerala. My dentist's from Romania.
-My boss is Lebanese. And my Emirati friend called me "habibi" five minutes after we met.
-*(count on fingers, faster and faster)*
+1979. Dubai builds a thirty-nine-storey tower in the middle of the sand.
+People asked who would ever go all the way out there.
+*(B-roll: old World Trade Centre photo)*
+Today it's the middle of the city.
 
-Every taxi driver has a better life story than anything on Netflix.
-*(lean in, whisper it like a secret)*
+1985. Emirates launches with two leased planes.
+*(hold up two fingers)* Two.
+Today it's one of the biggest airlines on earth.
+*(B-roll: A380 on the runway)*
 
-And on the 2nd of December, the whole country turns red, green, white and black.
-The buildings. The kids. The cars. *Especially* the cars.
-*(cut to flag-wrapped car, laugh)*
+They said you can't build an island in the sea. Then came the Palm.
+They said you can't build the tallest tower in the world. Eight hundred and twenty-eight metres.
+And in 2021, the UAE put a probe in orbit around Mars. The first Arab mission ever to get there.
+*(B-roll: Palm aerial → Burj Khalifa → Hope probe)*
 
-**TURN (slow down, no music for 2 s)**
-I came here for two years.
-*(beat)*
-That was [X] years ago.
-*(small smile, look away, look back)*
+And this is the part most people miss.
+*(front angle, lean in)*
+None of it was luck. It was the same decision, made again and again:
+build first, and let the doubters catch up.
 
-So when people back home ask why I'm still here…
-I just say: you'd have to live it.
-*(warm, hold the look)*
+Fifty-five years. Around two hundred nationalities.
+More than ten million people who now call it home.
+*(B-roll: skyline at night, flags)*
 
-Happy 55th, UAE. 🇦🇪
-*(hold 1 s, cut)*
+Some saw it early.
+Most only saw it once it was already built.
+*(profile angle, pause, then turn to camera)*
 
-## On-screen hook
-Explaining the UAE to people back home 😭
+Happy Eid Al Etihad.
+*(small smile, hold 1 s, cut)*
+
+## On-screen text sequence
+the UAE follows one pattern → people doubted it → 1971 → it lasted → 1979 → in the sand →
+two planes → Two. → the Palm → 828 metres → Mars → most people miss → build first →
+200 nationalities → once it was built → Eid Al Etihad Mubarak 🇦🇪
 
 ## Caption (copy-paste)
 
-55 years of the UAE and I still can't explain it properly to anyone who hasn't lived here.
-Came for two years. Still here. Happy Eid Al Etihad to every citizen and resident 🇦🇪
-Tell me the moment you knew you weren't leaving 👇
+The UAE follows a simple pattern:
+every time the world doubts it, it becomes the thing the world copies.
 
-#EidAlEtihad #UAENationalDay #UAE55 #UAE #Dubai #DubaiLife #OnlyInDubai #ExpatLife
+• 1971: the emirates unite. Many said it wouldn't last. 55 years later, here we are.
+• 1979: a 39-storey tower in the sand. Today it's the centre of the city.
+• 1985: an airline with two leased planes. Today, one of the biggest on earth.
+• 2010: the tallest building in the world, 828 m.
+• 2021: the first Arab mission to reach Mars.
+
+Some saw it early. Most only saw it once it was already built.
+
+Eid Al Etihad Mubarak to every citizen and resident 🇦🇪
+What did you see early that everyone else doubted? 👇
+
+#EidAlEtihad #UAENationalDay #UAE55 #UAE #Dubai #MyDubai #DubaiLife
+
+## Fact check (before filming)
+- Union: 2 Dec 1971, six emirates; Ras Al Khaimah joined Feb 1972. The script says "the emirates
+  decide to become one country", which is accurate either way.
+- Dubai World Trade Centre tower: opened 1979, 39 floors, then on the edge of the city.
+- Emirates: first flights Oct 1985 with two leased aircraft.
+- Burj Khalifa: 828 m, opened 2010.
+- Hope probe: entered Mars orbit 9 Feb 2021, first Arab interplanetary mission.
+- Population: about 11 million today; around 200 nationalities is the official figure usually quoted.
 
 ## Post time
 1 Dec, 8–9 pm UAE, or 2 Dec morning.
